@@ -75,7 +75,7 @@ menu:
 # │  Variables for release control                                                                 │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 
-version: 1.0.2
+version: 1.0.3
 #Flip status to 'active' for publication. Flip to 'draft' for CI
 status: active
 
